@@ -28,6 +28,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           answer_hash: string
           answer_salt: string
@@ -88,6 +89,7 @@ export type Database = {
           transferred_member_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           anniversary_date?: string | null
@@ -184,6 +186,7 @@ export type Database = {
           updated_at: string
           visitor_id: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           anniversary_date?: string | null
@@ -248,6 +251,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: number
           min_tenure_months?: number
@@ -276,6 +280,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           abbreviation?: string
           address?: string
@@ -308,6 +313,7 @@ export type Database = {
           notes: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           family_name: string
@@ -355,6 +361,7 @@ export type Database = {
           wants_prayer: boolean
           wants_to_know_christ: boolean
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           anniversary_date?: string | null
@@ -442,6 +449,7 @@ export type Database = {
           spiritual_maturity: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           anniversary_date?: string | null
@@ -511,6 +519,7 @@ export type Database = {
           phone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -540,6 +549,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -570,6 +580,7 @@ export type Database = {
           visit_type: string
           visited_by: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           follow_up_date?: string | null
@@ -620,6 +631,7 @@ export type Database = {
           recorded_by: string | null
           visitor_id: string
         }
+        ComputedFields: never
         Insert: {
           activity_date?: string
           activity_type: string
@@ -673,7 +685,7 @@ export type Database = {
         Args: { _role: Database["public"]["Enums"]["app_role"] }
         Returns: string[]
       }
-      touch_last_login: { Args: never; Returns: undefined }
+      touch_last_login: { Args: Record<PropertyKey, never>; Returns: undefined }
       transfer_candidate_to_member: {
         Args: { _candidate_id: string }
         Returns: string
