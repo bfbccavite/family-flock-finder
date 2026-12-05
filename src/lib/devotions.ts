@@ -721,7 +721,9 @@ export function manilaDateKey(now = new Date()) {
 }
 
 export function devotionForToday(now = new Date()): Devotion {
-  return DEVOTIONS[manilaDayOfYear(now) % DEVOTIONS.length];
+  const devotion = DEVOTIONS[manilaDayOfYear(now) % DEVOTIONS.length];
+  if (!devotion) throw new Error("No daily devotions are available.");
+  return devotion;
 }
 
 /** Milliseconds until the next 12:00 midnight in Manila (UTC+8, no DST). */
