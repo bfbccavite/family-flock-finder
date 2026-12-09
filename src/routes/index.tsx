@@ -11,17 +11,22 @@ import { ChurchMark } from "@/components/app-shell/church-mark";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "BFBC Church Management System" },
+      { title: "Bethel Fundamental Baptist Church | BFBC Church Management System" },
       {
         name: "description",
         content:
           "Staff sign-in for Bethel Fundamental Baptist Church membership and visitation records.",
       },
-      { property: "og:title", content: "BFBC Church Management System" },
+      {
+        property: "og:title",
+        content: "Bethel Fundamental Baptist Church | BFBC Church Management System",
+      },
       {
         property: "og:description",
         content: "Membership and visitation records for Bethel Fundamental Baptist Church.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Landing,

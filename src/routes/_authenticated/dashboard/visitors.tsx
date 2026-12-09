@@ -21,6 +21,8 @@ export const Route = createFileRoute("/_authenticated/dashboard/visitors")({
       { name: "description", content: "Welcome and record first-time Sunday visitors." },
       { property: "og:title", content: "Sunday Visitor Intake | BFBC" },
       { property: "og:description", content: "First-time visitor intake for Bethel Fundamental Baptist Church." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: VisitorsPage,

@@ -44,6 +44,13 @@ export const Route = createFileRoute("/_authenticated/dashboard/visitation")({
     meta: [
       { title: "Visitation | BFBC Church Management System" },
       { name: "description", content: "Visitation records and follow-up scheduling." },
+      { property: "og:title", content: "Visitation | BFBC Church Management System" },
+      {
+        property: "og:description",
+        content: "Member visitation records and follow-up scheduling for Bethel Fundamental Baptist Church.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: VisitationPage,

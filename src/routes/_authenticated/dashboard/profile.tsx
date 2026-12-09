@@ -19,6 +19,13 @@ export const Route = createFileRoute("/_authenticated/dashboard/profile")({
     meta: [
       { title: "My profile | BFBC Church Management System" },
       { name: "description", content: "Update your staff profile details and password." },
+      { property: "og:title", content: "My profile | BFBC Church Management System" },
+      {
+        property: "og:description",
+        content: "Manage your staff profile and account security for Bethel Fundamental Baptist Church.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: ProfilePage,

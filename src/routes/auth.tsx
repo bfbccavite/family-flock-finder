@@ -15,6 +15,8 @@ export const Route = createFileRoute("/auth")({
       { name: "description", content: "Sign in to the BFBC church records system." },
       { property: "og:title", content: "Staff sign in | BFBC Church Management System" },
       { property: "og:description", content: "Sign in to the BFBC church records system." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: AuthPage,

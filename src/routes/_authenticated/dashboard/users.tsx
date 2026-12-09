@@ -44,6 +44,13 @@ export const Route = createFileRoute("/_authenticated/dashboard/users")({
     meta: [
       { title: "Staff accounts | BFBC Church Management System" },
       { name: "description", content: "Manage staff accounts, roles and access." },
+      { property: "og:title", content: "Staff accounts | BFBC Church Management System" },
+      {
+        property: "og:description",
+        content: "Manage staff accounts, roles and access for Bethel Fundamental Baptist Church.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: UsersPage,

@@ -7,6 +7,22 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 
 export const Route = createFileRoute("/_authenticated/dashboard/")({
+  head: () => ({
+    meta: [
+      { title: "Staff dashboard | BFBC Church Management System" },
+      {
+        name: "description",
+        content: "Church staff dashboard for membership, visitation, and first-time visitor records.",
+      },
+      { property: "og:title", content: "Staff dashboard | BFBC Church Management System" },
+      {
+        property: "og:description",
+        content: "Staff dashboard for Bethel Fundamental Baptist Church records and follow-up.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: DashboardHome,
 });
 

@@ -50,6 +50,13 @@ export const Route = createFileRoute("/_authenticated/dashboard/members")({
     meta: [
       { title: "Members | BFBC Church Management System" },
       { name: "description", content: "Church membership records and family groupings." },
+      { property: "og:title", content: "Members | BFBC Church Management System" },
+      {
+        property: "og:description",
+        content: "Membership records and family groupings for Bethel Fundamental Baptist Church.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: MembersPage,

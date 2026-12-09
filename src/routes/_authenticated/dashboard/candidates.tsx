@@ -32,6 +32,8 @@ export const Route = createFileRoute("/_authenticated/dashboard/candidates")({
       { name: "description", content: "Track baptismal class candidates and transfer them to membership." },
       { property: "og:title", content: "Baptismal Class Candidates | BFBC" },
       { property: "og:description", content: "Track baptismal class candidates and transfer them to membership." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: CandidatesPage,

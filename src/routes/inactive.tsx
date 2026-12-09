@@ -10,6 +10,8 @@ export const Route = createFileRoute("/inactive")({
       { name: "description", content: "This staff account has been deactivated." },
       { property: "og:title", content: "Account deactivated | BFBC Church Management System" },
       { property: "og:description", content: "This staff account has been deactivated." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: InactivePage,

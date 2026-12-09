@@ -26,6 +26,8 @@ export const Route = createFileRoute("/setup")({
         property: "og:description",
         content: "Create the first Super Admin account for the BFBC church records system.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: SetupPage,
